@@ -1,4 +1,4 @@
--- {...} replacements in reminder texts, like TimelineReminders: spell, spellname, npc, icon/texture,
+-- {...} replacements in reminder texts: spell, spellname, npc, icon/texture,
 -- raid markers, class/spec/role icons, {line}, {pos}. game lookups get passed in so tests can run them
 local _, ns = ...
 ns = ns or {}

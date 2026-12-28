@@ -1,4 +1,4 @@
--- widget helpers, stock Blizzard templates and menus. panels use the M33kAuras backdrop
+-- widget helpers, stock Blizzard templates and menus
 local _, ns = ...
 
 local Style = {
@@ -31,7 +31,7 @@ function W.Label(parent, text, size, color)
     return label
 end
 
--- same pane as M33kAuras (AceGUI TabGroup / InlineGroup)
+-- dark see-through pane with the tooltip border
 local GROUP_BACKDROP = {
     bgFile = "Interface\\ChatFrame\\ChatFrameBackground",
     edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",

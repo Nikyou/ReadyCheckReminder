@@ -63,7 +63,7 @@ local function create()
     frame.Inset:SetPoint("TOPLEFT", 4, -60)
     frame.Inset:SetPoint("BOTTOMRIGHT", -6, 26)
 
-    -- lighter see-through background like M33kAuras (PANEL_BACKGROUND_COLOR at 80%)
+    -- lighter than the stock background and a bit see-through
     local r, g, b = CreateColorFromHexString("ff1f1e21"):GetRGB()
     frame.Bg:SetColorTexture(r, g, b, 0.8)
     frame.Inset.Bg:Hide()

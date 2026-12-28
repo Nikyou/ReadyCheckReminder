@@ -61,7 +61,7 @@ local function refreshLineLabels()
     for _, row in ipairs(lineRows) do if row:IsShown() then row.label:SetText(lineLabel(row.line)) end end
 end
 
--- hover help for the text boxes, TimelineReminders style: "{code} -> what it turns into"
+-- hover help for the text boxes, each line is "{code} -> what it turns into"
 local ARROW = "|A:common-icon-forwardarrow:0:0|a"
 local EXAMPLE_VARS = {line = 2, pos = 3}
 
@@ -145,7 +145,7 @@ end
 
 local w = {}
 
--- titled box with two columns of checkboxes, like the M33kAuras multiselect load options
+-- titled box with two columns of checkboxes
 local function createLoadBox(setName, title, values, labels)
     local entry = {title = sectionTitle(title), box = register(W.Group(content)), checks = {}}
     for _, value in ipairs(values) do

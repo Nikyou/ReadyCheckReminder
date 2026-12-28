@@ -1,3 +1,7 @@
+#### 12.2.0
+### New season
+* The Worldcore: Azhemoth, Keth'rezar, Forgewatcher Eccutus, Vixilath, Gemellus Prime, The Oracle, Echo of Archaedas and Xal'atath.
+* The Gearhold: Noctinaxx.
 #### 12.1.7.1
 * TOC bump
 #### 12.1.7
